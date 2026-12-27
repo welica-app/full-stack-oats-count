@@ -1,0 +1,5 @@
+The last line of each function in `app.py` and `stock.py` says what it gives back. Which other function does it need for that?
+---
+For your count, use only the rows. Write down every row of one item with its id, and tick it off when you have added it. Do your six counts together make 28?
+---
+The route has these stops: `do_GET`, `stock_page`, `stock_list`, `bags_left`, and then the query with its tables. Say in a few words what each one does. For Leila, take your own number for oats, and say which other items you would not trust on the screen today.

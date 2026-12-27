@@ -1,0 +1,12 @@
+Compare oats with sugar in `python3 run.py rows`. In which lists does each one have rows, and how many?
+---
+Look at the ids in the joined rows for oats. How often do you see each delivery, and how often each outgoing row? What happens when all these lines are added up?
+---
+The query has to add up each list before the two meet. Fill the gaps:
+
+SELECT (SELECT COALESCE(SUM(...), 0) FROM deliveries d WHERE ...)
+     - (...)
+FROM items i
+WHERE i.code = ?
+
+For the test, take an item with two rows in each list, as oats has.
